@@ -63,7 +63,7 @@ nav a {
     font-weight: bold;
 }
 
-nav a:hover, nav a:focus-visible {
+nav a:hover {
     color: #426B83;
 }
 
@@ -266,7 +266,7 @@ footer {
         font-size: 1em;
     }
 
-    .form button:hover, .form button:focus-visible {
+    .form button:hover {
         background-color: #426B83;
     }
 
